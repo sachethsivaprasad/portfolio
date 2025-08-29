@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap');
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #000 0%, #222 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.center-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.container.card {
+  background: rgba(20, 20, 20, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.7);
+  padding: 2.5rem 2rem;
+  text-align: center;
+  width: 320px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0.5rem 0;
+  letter-spacing: 2px;
+}
+
+.title {
+  color: #bbb;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.avatar img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  border: 2px solid #444;
+}
+
+.socials {
+  margin: 15px 0;
+}
+.socials a {
+  margin: 0 10px;
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: #f39c12;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 1.2rem;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.98rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+nav a:hover {
+  background: #333;
+}
+
+.external-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 2rem;
+}
+
+.external-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.98rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.external-links a:hover {
+  background: #333;
+}
